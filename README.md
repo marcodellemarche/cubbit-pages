@@ -1,4 +1,23 @@
-# Cubbit Pages
+<p align="center">
+  <img src="docs/sheet.svg" alt="Cubbit Pages, technical sheet" width="360">
+</p>
+
+<h1 align="center">Cubbit Pages</h1>
+
+<p align="center"><b>Static sites on S3, encrypted in the browser.</b></p>
+
+<p align="center"><sub>for Cubbit · Go / S3 · part of <a href="https://marcodellemarche.com">marcodellemarche.com</a></sub></p>
+
+## On the sheet
+
+1. A folder of static files
+2. One command: cubbit-pages deploy
+3. AES-256-GCM, encrypted before it leaves the laptop
+4. Only index.html stays in clear: the login page
+5. The browser decrypts each page straight from the bucket
+6. No backend, no npm dependencies, a GitHub Action included
+
+## About
 
 CLI to deploy static sites to [Cubbit](https://cubbit.io) S3, with optional AES-256-GCM client-side encryption.
 
